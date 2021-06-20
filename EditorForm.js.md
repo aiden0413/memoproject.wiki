@@ -12,5 +12,5 @@ EDITOR를 사용 할 수 있게 됩니다.
 
 ![image](https://user-images.githubusercontent.com/84571770/122671465-a9c51d80-d201-11eb-8432-f78e0fb1feb5.png)
 
-
+초기에 클릭한 메모의 id값을 가진 정보들을 불러오며, title과 content값을 변경시 window.localStorage에 저장됩니다.
 위 기능을 사용하기 위해 수업 중 멘토님에게 추천받은 draft-js를 import 해서 사용했습니다.
