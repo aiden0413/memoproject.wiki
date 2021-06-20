@@ -12,6 +12,6 @@
 
 ![image](https://user-images.githubusercontent.com/84571770/122670930-5eaa0b00-d1ff-11eb-98cd-5ec146c04921.png)
 
-
+1초간격으로 시간을 갱신하고, 3초간격으로 날씨정보를 갱신합니다.
 
 
