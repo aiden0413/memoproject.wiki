@@ -17,7 +17,7 @@
 DB를 불러오고 , 또 저장하는 함수 입니다.
 
 위 함수를 이용해서 Memos.js 에 정한 메모지 양식에 맞춰 data를 입력받아
-그 data를 json 형태로 변환하여 firebase DB 로 전송하는 과정입니다.
+그 data를 json 형태에서 String 변환하여 firebase DB 로 전송하는 과정입니다.
 
 ![firebase 색상](https://user-images.githubusercontent.com/84571770/122670654-15a58700-d1fe-11eb-8649-6262d06963a0.png)
 
