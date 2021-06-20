@@ -9,10 +9,13 @@
 툴바는 기본 **메인화면** 과 **새 메모 작성**을 했을 때
 
 메인화면
+
+
 ![image](https://user-images.githubusercontent.com/84571770/122669470-7a5de300-d1f8-11eb-9160-35f34d624cc0.png)
 
 
 새 메모 작성
+
 
 ![image](https://user-images.githubusercontent.com/84571770/122669472-80ec5a80-d1f8-11eb-9c7f-cb96d352b6ea.png)
 
